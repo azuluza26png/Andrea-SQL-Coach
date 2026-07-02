@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Andrea's ITM 304 SQL Coach</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 Andrea's ITM 304 SQL Coach</h1>
+
+    <p>Your personal SQL study assistant.</p>
+
+    <div class="buttons">
+        <button onclick="quickReply('sql')">SQL Basics</button>
+        <button onclick="quickReply('pk')">Primary Keys</button>
+        <button onclick="quickReply('fk')">Foreign Keys</button>
+        <button onclick="quickReply('join')">JOINs</button>
+        <button onclick="quickReply('normal')">Normalization</button>
+        <button onclick="quickReply('quiz')">Quiz Help</button>
+    </div>
+
+    <div id="chatbox">
+        <p><strong>Coach:</strong> Hi Andrea! 👋 Ask me anything about SQL.</p>
+    </div>
+
+    <input
+        type="text"
+        id="userInput"
+        placeholder="Ask me something...">
+
+    <button id="sendBtn" onclick="sendMessage()">Send</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
